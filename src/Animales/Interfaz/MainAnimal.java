@@ -23,9 +23,9 @@ public class MainAnimal {
             if (animal instanceof Animal) {
                 Animal a = (Animal) animal;
 
-                System.out.println(a.tipoAnimal() + ": "
-                        + a.getNombre() + " dice "
-                        + a.comunicarse());
+                System.out.println("Tipo: " + a.tipoAnimal()
+                        + " - Nombre: " + a.getNombre()
+                        + " - Sonido: " + a.comunicarse());
             }
         }
     }
